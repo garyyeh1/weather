@@ -9,11 +9,15 @@
 </head>
 <body background="picture.jpg">
     <form>
-        <h1>Weather App </h1>
+        <div id = 'head'>
+            <h1>Weather App </h1>
+            <div id = "takeInput">
+                <input type="text" id ="place" placeholder="Search a city" required>
+                <button id="submit" >Get weather!</button>
+            </div>
+        </div>
         <p id="message">Hello Weather App!</p>
 
-        <input type="text" id ="place" required>
-        <button id="submit" >Get weather!</button>
         <div id = 'container'></div>
     </form>
 </body>

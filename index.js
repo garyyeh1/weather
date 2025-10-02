@@ -1,4 +1,4 @@
-document.getElementById("message").textContent = 'This js JS'
+document.getElementById("message").textContent = 'Powered by JS'
 console.log("Loaded")
 
 document.querySelector("form").addEventListener('submit', getWeather)
@@ -26,7 +26,7 @@ async function getWeather(e){
             let tempMin = data.main.temp_min
             let tempMax = data.main.temp_max
             let conditions = data.weather[0].main
-            let info = [`City: ${name}`, `Max temperature (C): ${tempMax}`, `Min temperature (C): ${tempMin}`, `Conditions: ${conditions}`]
+            let info = [`City: ${name}`, `Max temperature (K): ${tempMax}`, `Min temperature (K): ${tempMin}`, `Conditions: ${conditions}`]
             info.forEach(item =>{
 
                 let innerDisplay = document.createElement('div')

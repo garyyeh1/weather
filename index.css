@@ -1,0 +1,51 @@
+*{
+    font-family: 'Noto Sans', sans-serif;
+
+}
+
+#head{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#takeInput{
+    display: flex;
+    align-self: center;
+    gap: 10px;
+    
+}
+
+
+html{
+    height:100%;
+    width: 100%;
+}
+
+input {
+
+    border: none;
+    outline: none;
+    border-radius: 0.5rem;
+    width: 24rem;
+    height: 3rem;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0 0 0.3rem 1rem;
+    color: #f3f3f3;
+    
+}
+input::placeholder{
+    color: #f3f3f3;
+}
+
+button{
+    margin-top: 2.5px;
+    border-radius: 0.5rem;
+    width: 6rem;
+    height: 3rem;
+    background-color:palevioletred;
+    border:none;
+    color:rgb(255, 255, 255);
+
+    
+}
